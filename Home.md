@@ -628,7 +628,7 @@ This is proprietary software. Unauthorized copying, distribution, or modificatio
 
 For technical support or inquiries:
 
-1. **Email:** jayjarmacz@gmail.com
+1. **Email:** jason@jarmacz.com
 2. **Documentation:** See [DEPLOYMENT.md](DEPLOYMENT.md)
 3. **Issue Tracking:** Contact via email
 
