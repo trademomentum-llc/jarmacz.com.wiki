@@ -9,7 +9,7 @@
 
 **Architecting Human-as-the-Loop Frameworks for Shared Autonomy**
 
-[Visit Website](https://jarmacz.com) | [Research Papers](#research) | [Frameworks](#frameworks) | [Contact](#contact)
+[Visit Website](https://www.jarmacz.com) | [Research Papers](#research) | [Frameworks](#frameworks) | [Contact](#contact)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 ## Overview
 
-This repository contains the complete website and backend infrastructure for **Jarmacz.com**, a NeuroProgressive AI Evolution Strategist specializing in human-as-the-loop frameworks, synthetic intelligence architecture, and transformative AI strategies.
+This repository contains the complete website and backend infrastructure for **[Jarmacz.com](https://www.jarmacz.com)**, a NeuroProgressive AI Evolution Strategist specializing in human-as-the-loop frameworks, synthetic intelligence architecture, and transformative AI strategies.
 
 ### Mission Statement
 
